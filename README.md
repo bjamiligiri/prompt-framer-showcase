@@ -100,6 +100,6 @@ TypeScript · VS Code Chat Participant API · VS Code Language Model API · Secr
 
 ## Access
 
-The code is in a private repository and is not open source. To request access, contact the owner, @bhanu507.
+The code is in a private repository and is not open source. To request access, contact the owner, @bjamiligiri.
 
 Copyright (c) 2026 Bhanu. All rights reserved.
